@@ -1,6 +1,6 @@
 # Razor Pages CRUD with EF Core and Distributed Cache
 
-[![CI](https://github.com/TrongDatUTC/razor-page-impl/actions/workflows/ci.yml/badge.svg)](https://github.com/TrongDatUTC/razor-page-impl/actions/workflows/ci.yml)
+[![CI](https://github.com/TrongDatUTC/razor-pages-efcore-ncache/actions/workflows/ci.yml/badge.svg)](https://github.com/TrongDatUTC/razor-pages-efcore-ncache/actions/workflows/ci.yml)
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet)
 ![EF Core](https://img.shields.io/badge/EF%20Core-SQL%20Server-512BD4)
 ![License](https://img.shields.io/badge/license-MIT-green)
